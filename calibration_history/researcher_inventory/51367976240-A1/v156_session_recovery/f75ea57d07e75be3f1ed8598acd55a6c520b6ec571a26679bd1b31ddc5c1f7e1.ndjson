@@ -1,0 +1,3 @@
+{"detail": null, "event": "session_created", "session_id": "sess_0b17d2e23cfa7750806b2be7c7d2d881998d63e5c975fcbcc2", "session_type": "researcher_inventory_v55_contract_isolated_extract", "status": "in_progress", "unix": 1798039495.9431958}
+{"detail": null, "event": "session_created", "session_id": "sess_05eb3f2314f58b6a806b2be7de38e0819aa974550645235b4c", "session_type": "researcher_inventory_v55_contract_isolated_extract", "status": "in_progress", "unix": 1798039518.3897476}
+{"detail": null, "event": "session_created", "session_id": "sess_0131c9db723a179c806b2be7f30a2c8199b7a0ebdc3e84f0c6", "session_type": "researcher_inventory_v55_contract_isolated_extract", "status": "in_progress", "unix": 1798039539.1527996}
